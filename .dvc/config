@@ -1,0 +1,6 @@
+[core]
+    remote = myremote
+['remote "url"']
+    url = s3://ark-mlops-1234
+['remote "myremote"']
+    url = s3://ark-mlops-1234
